@@ -34,6 +34,7 @@ section{padding:80px 0}.eyebrow{color:var(--green-700);font-size:.78rem;letter-s
 footer{background:#0a2a20;color:#fff;padding:30px 0;text-align:center;font-size:.88rem}footer a{color:var(--lime)}
 @media(max-width:860px){.hero-grid,.why-grid,.contact-wrap,.services-grid{grid-template-columns:1fr;gap:30px}nav ul{display:none}.why-img{height:280px}.nav-row{justify-content:space-between}}
 @media(max-width:480px){.container{padding:0 16px}.website-logo{width:135px;height:58px}.nav-row{gap:10px}.cta-call{font-size:.78rem;padding:9px 12px}.hero{padding:65px 0}.hero h1{font-size:2rem}section{padding:55px 0}.hero-card,.enquiry-form{padding:22px}.hero-ctas{flex-direction:column}.hero-ctas .btn{width:100%}}
+<<<<<<< HEAD
 .language-control {
     display: flex;
     align-items: center;
@@ -65,3 +66,5 @@ footer{background:#0a2a20;color:#fff;padding:30px 0;text-align:center;font-size:
         margin: 8px 0;
     }
 }
+=======
+>>>>>>> 720eac5731826e78f0d32947a44d78cfb3d4ec99
