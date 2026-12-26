@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shree Ganesh Agro Services - Pest Control & Fertilizers | Nagaon, Kolhapur</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+.nav-row{flex-wrap:wrap;gap:8px}
+.lang-switch{display:flex;gap:4px}
+.lang-switch button{font:600 13px 'Poppins',sans-serif;padding:6px 10px;border:1px solid #2e7d32;border-radius:999px;background:#fff;color:#2e7d32;cursor:pointer}
+.lang-switch button[aria-pressed="true"]{background:#2e7d32;color:#fff}
+html:not([lang="en"]) h1,html:not([lang="en"]) h2{font-family:'Poppins',sans-serif;line-height:1.35}
+</style>
+</head>
+<body>
+<header class="nav">
+  <div class="container nav-row">
+    <a class="brand" href="#home" aria-label="Shree Ganesh Agro Services home">
+      <img src="logo.png" alt="Shree Ganesh Agro Services Logo" class="website-logo">
+    </a>
+    <nav aria-label="Main navigation"><ul>
+      <li><a href="#services" data-i18n="navServices">Services</a></li>
+      <li><a href="#fertilizer" data-i18n="navFert">Fertilizers</a></li>
+      <li><a href="#why" data-i18n="navWhy">Why Us</a></li>
+      <li><a href="#contact" data-i18n="navContact">Contact</a></li>
+    </ul></nav>
+    <div class="lang-switch" role="group" aria-label="Language">
+      <button type="button" data-lang="mr" aria-pressed="false">मराठी</button>
+      <button type="button" data-lang="hi" aria-pressed="false">हिंदी</button>
+      <button type="button" data-lang="en" aria-pressed="true">English</button>
+    </div>
+    <!-- <li class="language-control">
+    <label for="languageSelect">Language:</label>
+
+    <select id="languageSelect">
+        <option value="en">English</option>
+        <option value="mr">मराठी</option>
+        <option value="hi">हिन्दी</option>
+    </select>
+</li>-->
+    <a href="tel:9823598056" class="cta-call">📞 98235 98056</a>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="container hero-grid">
+    <div>
+      <span class="tag" data-i18n="tag">Trusted Pest Control & Fertilizer Supply</span>
+      <h1 data-i18n="h1">Protecting Farms & Homes,<br>Growing <em>Healthier Crops.</em></h1>
+      <p class="lede" data-i18n="lede">Shree Ganesh Agro Services delivers reliable pest control and quality fertilizers across Nagaon.</p>
+      <div class="hero-ctas">
+        <a href="tel:9823598056" class="btn btn-primary" data-i18n="callBtn">Call Suresh Kadam →</a>
+        <a href="#services" class="btn btn-ghost" data-i18n="servicesBtn">Our Services</a>
+      </div>
+    </div>
+    <div class="hero-card">
+      <h2 data-i18n="facts">Quick Facts</h2>
+      <div class="stat"><span data-i18n="stat1">Years of Experience</span><b>20+</b></div>
+      <div class="stat"><span data-i18n="stat2">Happy Customers</span><b>2,500+</b></div>
+      <div class="stat"><span data-i18n="stat3">Farms Served</span><b>500+</b></div>
+      <div class="stat"><span data-i18n="stat4">Products Stocked</span><b>50+</b></div>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="container">
+    <span class="eyebrow" data-i18n="svcEye">What we do</span>
+    <h2 class="section-title" data-i18n="svcTitle">Complete Pest Control Solutions</h2>
+    <p class="section-sub" data-i18n="svcSub">Modern, safe treatments to keep your property pest-free all year round.</p>
+    <div class="services-grid">
+      <article class="service"><h3 data-i18n="s1">Termite Control</h3><p data-i18n="s1p">Pre and post-construction termite treatment with long-lasting protection.</p></article>
+      <article class="service"><h3 data-i18n="s2">Rodent Control</h3><p data-i18n="s2p">Safe rodent management for homes, godowns, shops and farms.</p></article>
+      <article class="service"><h3 data-i18n="s3">Mosquito & Fly Control</h3><p data-i18n="s3p">Fogging, larvicide and residual spray services.</p></article>
+      <article class="service"><h3 data-i18n="s4">Cockroach & Ant</h3><p data-i18n="s4p">Odourless gel-baiting treatments for kitchens, restaurants and homes.</p></article>
+      <article class="service"><h3 data-i18n="s5">Agricultural Pest Control</h3><p data-i18n="s5p">Crop-safe spraying to protect yields and increase productivity.</p></article>
+      <article class="service"><h3 data-i18n="s6">Bed Bug & Wood Borer</h3><p data-i18n="s6p">Deep treatment for beds, sofas and wooden furniture with a warranty.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="fertilizer" class="fertilizer">
+  <div class="container">
+    <span class="eyebrow" data-i18n="fEye">Fertilizers & Farm Inputs</span>
+    <h2 class="section-title" data-i18n="fTitle">Grow More with the Right Nutrition</h2>
+    <p class="section-sub" data-i18n="fSub">Quality-tested fertilizers and farm inputs suited to Nagaon soil, sugarcane, jowar, vegetable and horticulture crops.</p>
+    <div class="fert-list">
+      <div class="fert-item"><span class="dot"></span><div><h3 data-i18n="f1">Organic & Bio-Fertilizers</h3><p data-i18n="f1p">Vermicompost, neem cake, cow dung manure and bio-cultures.</p></div></div>
+      <div class="fert-item"><span class="dot"></span><div><h3 data-i18n="f2">Chemical Fertilizers</h3><p data-i18n="f2p">Urea, DAP, MOP, 10:26:26, 12:32:16, SSP and NPK blends.</p></div></div>
+      <div class="fert-item"><span class="dot"></span><div><h3 data-i18n="f3">Micronutrients & Growth Boosters</h3><p data-i18n="f3p">Zinc, boron, iron, calcium, humic acid and seaweed extracts.</p></div></div>
+      <div class="fert-item"><span class="dot"></span><div><h3 data-i18n="f4">Pesticides, Fungicides & Herbicides</h3><p data-i18n="f4p">Crop protection products with usage guidance. Always follow the product label and local agricultural advice.</p></div></div>
+      <div class="fert-item"><span class="dot"></span><div><h3 data-i18n="f5">Seeds & Spray Equipment</h3><p data-i18n="f5p">Hybrid seeds along with battery/hand sprayers and accessories.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="why" id="why">
+  <div class="container why-grid">
+    <div class="why-img" role="img" aria-label="Green agricultural field"></div>
+    <div>
+      <span class="eyebrow" data-i18n="wEye">Why Choose Us</span>
+      <h2 class="section-title" data-i18n="wTitle">Local Experience. Trusted Results.</h2>
+      <div class="feature"><span class="num">01</span><div><h3 data-i18n="w1">Rooted in Nagaon, Kolhapur</h3><p data-i18n="w1p">Serving local farmers and families for years.</p></div></div>
+      <div class="feature"><span class="num">02</span><div><h3 data-i18n="w2">Safe & Approved Products</h3><p data-i18n="w2p">Reputed fertilizer brands and responsible product guidance.</p></div></div>
+      <div class="feature"><span class="num">03</span><div><h3 data-i18n="w3">Personal Guidance</h3><p data-i18n="w3p">Suresh Kadam personally advises on the right treatment or mix.</p></div></div>
+      <div class="feature"><span class="num">04</span><div><h3 data-i18n="w4">Fair & Honest Pricing</h3><p data-i18n="w4p">Transparent charges and MRP-based fertilizer sales.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="container">
+    <span class="eyebrow contact-eyebrow" data-i18n="cEye">Get in touch</span>
+    <h2 class="section-title" data-i18n="cTitle">Talk to us for pest control or fertilizers</h2>
+    <p class="section-sub contact-sub" data-i18n="cSub">Call, WhatsApp, visit our shop, or send us an enquiry below.</p>
+    <div class="contact-wrap">
+      <div class="contact-grid">
+        <a href="tel:9823598056" class="contact-info-item"><span class="ic">☎</span><div><h3 data-i18n="cCall">Call Suresh Kadam</h3><p>+91 98235 98056</p></div></a>
+        <div class="contact-info-item"><span class="ic">📍</span><div><h3 data-i18n="cVisit">Visit Us</h3><p data-i18n="cAddr">Nearby Gram Panchayat, Nagaon, Kolhapur</p></div></div>
+        <div class="contact-info-item"><span class="ic">🕒</span><div><h3 data-i18n="cHours">Working Hours</h3><p data-i18n="cTime">Mon - Sat<br>9:00 AM - 1:00 PM & 5:00 PM - 9:30 PM</p></div></div>
+      </div>
+      <form class="enquiry-form" id="enquiryForm">
+        <h3 data-i18n="formTitle">Send us an Enquiry</h3>
+        <div class="field"><label for="name" data-i18n="lName">Your Name</label><input id="name" name="n" required placeholder="Ramesh Patil" data-i18n-ph="phName"></div>
+        <div class="field"><label for="phone" data-i18n="lPhone">Phone Number</label><input id="phone" name="p" required type="tel" inputmode="tel" placeholder="98XXXXXXXX"></div>
+        <div class="field"><label for="message" data-i18n="lMsg">Your Requirement</label><textarea id="message" name="m" rows="3" required placeholder="Termites in my home / need fertilizer for sugarcane..." data-i18n-ph="phMsg"></textarea></div>
+        <button class="btn btn-primary" type="submit" data-i18n="send">Send Enquiry via WhatsApp →</button>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="container" data-i18n="footer">© 2026 Shree Ganesh Agro Services · Nagaon, Kolhapur · Prop. Suresh Kadam · <a href="tel:9823598056">98235 98056</a></div></footer>
+
+<script>
+const T = {
+  mr: {
+    title: 'श्री गणेश ॲग्रो सर्व्हिसेस - कीड नियंत्रण व खते | नागाव, कोल्हापूर',
+    navServices: 'सेवा', navFert: 'खते', navWhy: 'आम्हीच का', navContact: 'संपर्क',
+    tag: 'कीड नियंत्रण व खत पुरवठ्यासाठी विश्वासू नाव',
+    h1: 'शेती व घरांचे संरक्षण,<br>पिके अधिक <em>निरोगी.</em>',
+    lede: 'श्री गणेश ॲग्रो सर्व्हिसेस नागावमध्ये खात्रीशीर कीड नियंत्रण आणि दर्जेदार खते पुरवते.',
+    callBtn: 'सुरेश कदम यांना फोन करा →', servicesBtn: 'आमच्या सेवा',
+    facts: 'थोडक्यात माहिती', stat1: 'वर्षांचा अनुभव', stat2: 'समाधानी ग्राहक', stat3: 'सेवा दिलेली शेते', stat4: 'उपलब्ध उत्पादने',
+    svcEye: 'आम्ही काय करतो', svcTitle: 'संपूर्ण कीड नियंत्रण सेवा',
+    svcSub: 'तुमची मालमत्ता वर्षभर कीडमुक्त ठेवण्यासाठी आधुनिक व सुरक्षित उपचार.',
+    s1: 'वाळवी नियंत्रण', s1p: 'बांधकामापूर्वी व नंतर दीर्घकाळ संरक्षण देणारी वाळवी प्रक्रिया.',
+    s2: 'उंदीर नियंत्रण', s2p: 'घरे, गोदामे, दुकाने व शेतांसाठी सुरक्षित उंदीर बंदोबस्त.',
+    s3: 'डास व माशी नियंत्रण', s3p: 'धूर फवारणी, अळीनाशक व दीर्घकाळ टिकणारी फवारणी सेवा.',
+    s4: 'झुरळ व मुंगी नियंत्रण', s4p: 'स्वयंपाकघर, हॉटेल व घरांसाठी वासरहित जेल उपचार.',
+    s5: 'शेती कीड नियंत्रण', s5p: 'उत्पादन जपण्यासाठी व वाढवण्यासाठी पिकांना सुरक्षित फवारणी.',
+    s6: 'ढेकूण व लाकूड भुंगा', s6p: 'पलंग, सोफा व लाकडी फर्निचरसाठी वॉरंटीसह सखोल उपचार.',
+    fEye: 'खते व शेती साहित्य', fTitle: 'योग्य पोषण, जास्त उत्पादन',
+    fSub: 'नागावची माती, ऊस, ज्वारी, भाजीपाला व फळपिकांसाठी योग्य, दर्जा तपासलेली खते व शेती साहित्य.',
+    f1: 'सेंद्रिय व जैविक खते', f1p: 'गांडूळ खत, निंबोळी पेंड, शेणखत व जैविक संवर्धके.',
+    f2: 'रासायनिक खते', f2p: 'युरिया, DAP, MOP, 10:26:26, 12:32:16, SSP व NPK मिश्रखते.',
+    f3: 'सूक्ष्म अन्नद्रव्ये व वाढवर्धके', f3p: 'झिंक, बोरॉन, लोह, कॅल्शियम, ह्युमिक ॲसिड व समुद्री शेवाळ अर्क.',
+    f4: 'कीटकनाशके, बुरशीनाशके व तणनाशके', f4p: 'वापराच्या मार्गदर्शनासह पीक संरक्षण उत्पादने. नेहमी उत्पादनावरील लेबल व स्थानिक कृषी सल्ला पाळा.',
+    f5: 'बियाणे व फवारणी साहित्य', f5p: 'संकरित बियाणे, बॅटरी/हात पंप व इतर साहित्य.',
+    wEye: 'आम्हालाच का निवडावे', wTitle: 'स्थानिक अनुभव. विश्वासार्ह परिणाम.',
+    w1: 'नागाव, कोल्हापूरशी घट्ट नाते', w1p: 'अनेक वर्षांपासून स्थानिक शेतकरी व कुटुंबांच्या सेवेत.',
+    w2: 'सुरक्षित व मान्यताप्राप्त उत्पादने', w2p: 'नामांकित खत ब्रँड व जबाबदार मार्गदर्शन.',
+    w3: 'वैयक्तिक मार्गदर्शन', w3p: 'योग्य उपचार किंवा खत मिश्रणाबाबत सुरेश कदम स्वतः सल्ला देतात.',
+    w4: 'रास्त व प्रामाणिक दर', w4p: 'पारदर्शक शुल्क आणि MRP नुसार खत विक्री.',
+    cEye: 'संपर्क साधा', cTitle: 'कीड नियंत्रण किंवा खतांसाठी आमच्याशी बोला',
+    cSub: 'फोन करा, WhatsApp करा, दुकानाला भेट द्या किंवा खाली चौकशी पाठवा.',
+    cCall: 'सुरेश कदम यांना फोन करा', cVisit: 'दुकानाला भेट द्या', cAddr: 'ग्रामपंचायतीजवळ, नागाव, कोल्हापूर',
+    cHours: 'कामाची वेळ', cTime: 'सोम - शनि<br>सकाळी 9:00 - दुपारी 1:00 व संध्याकाळी 5:00 - रात्री 9:30',
+    formTitle: 'चौकशी पाठवा', lName: 'तुमचे नाव', lPhone: 'फोन नंबर', lMsg: 'तुमची गरज',
+    phName: 'रमेश पाटील', phMsg: 'घरात वाळवी आहे / उसासाठी खत हवे आहे...',
+    send: 'WhatsApp वर चौकशी पाठवा →',
+    footer: '© 2026 श्री गणेश ॲग्रो सर्व्हिसेस · नागाव, कोल्हापूर · प्रो. सुरेश कदम · <a href="tel:9823598056">98235 98056</a>',
+    greet: (n, p, m) => `नमस्कार सुरेशजी, मी ${n} (${p}). ${m}`
+  },
+  hi: {
+    title: 'श्री गणेश एग्रो सर्विसेस - कीट नियंत्रण और खाद | नागांव, कोल्हापुर',
+    navServices: 'सेवाएँ', navFert: 'खाद', navWhy: 'हम ही क्यों', navContact: 'संपर्क',
+    tag: 'कीट नियंत्रण और खाद आपूर्ति के लिए भरोसेमंद नाम',
+    h1: 'खेत और घर की सुरक्षा,<br>फसलें ज़्यादा <em>स्वस्थ.</em>',
+    lede: 'श्री गणेश एग्रो सर्विसेस नागांव में भरोसेमंद कीट नियंत्रण और अच्छी गुणवत्ता की खाद उपलब्ध कराती है।',
+    callBtn: 'सुरेश कदम को कॉल करें →', servicesBtn: 'हमारी सेवाएँ',
+    facts: 'एक नज़र में', stat1: 'वर्षों का अनुभव', stat2: 'संतुष्ट ग्राहक', stat3: 'सेवा दिए गए खेत', stat4: 'उपलब्ध उत्पाद',
+    svcEye: 'हम क्या करते हैं', svcTitle: 'संपूर्ण कीट नियंत्रण सेवाएँ',
+    svcSub: 'आपकी संपत्ति को साल भर कीट-मुक्त रखने के लिए आधुनिक और सुरक्षित उपचार।',
+    s1: 'दीमक नियंत्रण', s1p: 'निर्माण से पहले और बाद में लंबे समय तक सुरक्षा देने वाला दीमक उपचार।',
+    s2: 'चूहा नियंत्रण', s2p: 'घर, गोदाम, दुकान और खेतों के लिए सुरक्षित चूहा प्रबंधन।',
+    s3: 'मच्छर और मक्खी नियंत्रण', s3p: 'फॉगिंग, लार्वानाशक और लंबे असर वाले छिड़काव की सेवा।',
+    s4: 'कॉकरोच और चींटी नियंत्रण', s4p: 'रसोई, रेस्तरां और घरों के लिए बिना गंध वाला जेल उपचार।',
+    s5: 'कृषि कीट नियंत्रण', s5p: 'पैदावार बचाने और बढ़ाने के लिए फसल-सुरक्षित छिड़काव।',
+    s6: 'खटमल और लकड़ी का घुन', s6p: 'बिस्तर, सोफ़ा और लकड़ी के फर्नीचर का वारंटी के साथ गहन उपचार।',
+    fEye: 'खाद और कृषि सामग्री', fTitle: 'सही पोषण, ज़्यादा पैदावार',
+    fSub: 'नागांव की मिट्टी, गन्ना, ज्वार, सब्ज़ी और बागवानी फसलों के लिए जाँची-परखी खाद और कृषि सामग्री।',
+    f1: 'जैविक खाद', f1p: 'वर्मीकम्पोस्ट, नीम खली, गोबर खाद और जैव-कल्चर।',
+    f2: 'रासायनिक खाद', f2p: 'यूरिया, DAP, MOP, 10:26:26, 12:32:16, SSP और NPK मिश्रण।',
+    f3: 'सूक्ष्म पोषक तत्व और वृद्धि वर्धक', f3p: 'जिंक, बोरॉन, आयरन, कैल्शियम, ह्यूमिक एसिड और समुद्री शैवाल अर्क।',
+    f4: 'कीटनाशक, फफूंदनाशक और खरपतवारनाशक', f4p: 'उपयोग की सलाह के साथ फसल सुरक्षा उत्पाद। हमेशा उत्पाद के लेबल और स्थानीय कृषि सलाह का पालन करें।',
+    f5: 'बीज और छिड़काव उपकरण', f5p: 'हाइब्रिड बीज, बैटरी/हाथ वाले स्प्रेयर और अन्य सामान।',
+    wEye: 'हमें क्यों चुनें', wTitle: 'स्थानीय अनुभव. भरोसेमंद नतीजे.',
+    w1: 'नागांव, कोल्हापुर से गहरा जुड़ाव', w1p: 'कई वर्षों से स्थानीय किसानों और परिवारों की सेवा में।',
+    w2: 'सुरक्षित और मान्यता प्राप्त उत्पाद', w2p: 'प्रतिष्ठित खाद ब्रांड और ज़िम्मेदार सलाह।',
+    w3: 'व्यक्तिगत मार्गदर्शन', w3p: 'सही उपचार या खाद मिश्रण के लिए सुरेश कदम खुद सलाह देते हैं।',
+    w4: 'उचित और ईमानदार दाम', w4p: 'पारदर्शी शुल्क और MRP पर खाद की बिक्री।',
+    cEye: 'संपर्क करें', cTitle: 'कीट नियंत्रण या खाद के लिए हमसे बात करें',
+    cSub: 'कॉल करें, WhatsApp करें, दुकान पर आएँ या नीचे पूछताछ भेजें।',
+    cCall: 'सुरेश कदम को कॉल करें', cVisit: 'दुकान पर आएँ', cAddr: 'ग्राम पंचायत के पास, नागांव, कोल्हापुर',
+    cHours: 'काम का समय', cTime: 'सोम - शनि<br>सुबह 9:00 - दोपहर 1:00 और शाम 5:00 - रात 9:30',
+    formTitle: 'पूछताछ भेजें', lName: 'आपका नाम', lPhone: 'फ़ोन नंबर', lMsg: 'आपकी ज़रूरत',
+    phName: 'रमेश पाटिल', phMsg: 'घर में दीमक है / गन्ने के लिए खाद चाहिए...',
+    send: 'WhatsApp पर पूछताछ भेजें →',
+    footer: '© 2026 श्री गणेश एग्रो सर्विसेस · नागांव, कोल्हापुर · प्रो. सुरेश कदम · <a href="tel:9823598056">98235 98056</a>',
+    greet: (n, p, m) => `नमस्ते सुरेश जी, मैं ${n} (${p}). ${m}`
+  }
+};
+
+const texts = document.querySelectorAll('[data-i18n]');
+const holders = document.querySelectorAll('[data-i18n-ph]');
+const buttons = document.querySelectorAll('[data-lang]');
+
+T.en = { title: document.title, greet: (n, p, m) => `Hi Suresh, I am ${n} (${p}). ${m}` };
+texts.forEach(el => T.en[el.dataset.i18n] = el.innerHTML);
+holders.forEach(el => T.en[el.dataset.i18nPh] = el.placeholder);
+
+function setLang(lang) {
+  if (!T[lang]) lang = 'en';
+  const d = T[lang];
+  texts.forEach(el => el.innerHTML = d[el.dataset.i18n]);
+  holders.forEach(el => el.placeholder = d[el.dataset.i18nPh]);
+  buttons.forEach(b => b.setAttribute('aria-pressed', b.dataset.lang === lang));
+  document.title = d.title;
+  document.documentElement.lang = lang;
+  try { localStorage.setItem('lang', lang); } catch (e) {}
+}
+
+buttons.forEach(b => b.addEventListener('click', () => setLang(b.dataset.lang)));
+
+let saved = 'en';
+try { saved = localStorage.getItem('lang') || 'en'; } catch (e) {}
+setLang(saved);
+
+document.getElementById('enquiryForm').addEventListener('submit', function(event) {
+  event.preventDefault();
+  const name = this.elements.n.value.trim();
+  const phone = this.elements.p.value.trim();
+  const message = this.elements.m.value.trim();
+  const text = T[document.documentElement.lang].greet(name, phone, message);
+  window.open('https://wa.me/919823598056?text=' + encodeURIComponent(text), '_blank', 'noopener');
+});
+</script>
+</body>
+</html>
